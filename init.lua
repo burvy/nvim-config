@@ -126,7 +126,6 @@ vim.api.nvim_create_autocmd("User", {
 -- Terminal: Use `Dev` to launch Powershell on the side
 vim.api.nvim_create_user_command("Dev", function()
   vim.cmd("topleft 60vsplit | terminal pwsh")
-  -- vim.cmd("startinsert") -- Insert Mode Automatically
 end, {})
 
 vim.keymap.set("t", "<Esc>", "<C-\\><C-n>")       -- ESC:   Terminal Normal Mode
